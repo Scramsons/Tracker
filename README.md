@@ -64,7 +64,7 @@ ad your MySQL password inthe space in the pic
 3. Start the application: npm start
 
 ## Using the Application
-Follow the on-screen prompts to navigate and interact with the application. Use arrow keys and Enter to make selections.
+Follow the on-screen prompts to navigate and interact with the application. Use arrow keys and Enter to make selections.8
 You can view and manage departments, roles, and employees as described in the application's features.
 
 ## Database Schema
